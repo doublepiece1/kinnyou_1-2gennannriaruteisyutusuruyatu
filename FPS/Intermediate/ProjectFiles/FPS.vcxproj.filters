@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\FPS.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\FPS.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\FPSEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\FPS">
+      <UniqueIdentifier>{50532BBC-C583-3744-9249-9A843E673DCF}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\FPS\FPS.Build.cs">
+      <Filter>Source\FPS</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\FPS\FPS.cpp">
+      <Filter>Source\FPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\FPS.h">
+      <Filter>Source\FPS</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\FPSCharacter.cpp">
+      <Filter>Source\FPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\FPSCharacter.h">
+      <Filter>Source\FPS</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\FPSGameMode.cpp">
+      <Filter>Source\FPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\FPSGameMode.h">
+      <Filter>Source\FPS</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\FPSPlayerController.cpp">
+      <Filter>Source\FPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\FPSPlayerController.h">
+      <Filter>Source\FPS</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Combat">
+      <UniqueIdentifier>{6C34B43F-891D-360C-9469-48279B19C604}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\FPS\Variant_Combat\AI">
+      <UniqueIdentifier>{4CB7DBF2-F4FE-3299-A1E7-B7F87F95E7FD}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\EnvQueryContext_Danger.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\EnvQueryContext_Danger.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\FPS\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Combat\Animation">
+      <UniqueIdentifier>{1861F3B3-CD27-3EC1-A145-41F7EA225243}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_CheckCombo.h">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Animation\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\FPS\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\FPS\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Combat\Gameplay">
+      <UniqueIdentifier>{4F45D5A5-86B4-39F5-935E-80FD557871A3}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatActivationVolume.cpp">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatActivationVolume.h">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatCheckpointVolume.cpp">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatCheckpointVolume.h">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatDamageableBox.cpp">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatDamageableBox.h">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatDummy.cpp">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatDummy.h">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatLavaFloor.cpp">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Gameplay\CombatLavaFloor.h">
+      <Filter>Source\FPS\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Combat\Interfaces">
+      <UniqueIdentifier>{07E710AE-C7B2-3F6F-9F14-6AFFD59C83E0}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatActivatable.cpp">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatActivatable.h">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatAttacker.cpp">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatAttacker.h">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatDamageable.cpp">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\Interfaces\CombatDamageable.h">
+      <Filter>Source\FPS\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Combat\UI">
+      <UniqueIdentifier>{D6F6E7FE-943E-3CF9-A7D2-24615065626C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Combat\UI\CombatLifeBar.cpp">
+      <Filter>Source\FPS\Variant_Combat\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Combat\UI\CombatLifeBar.h">
+      <Filter>Source\FPS\Variant_Combat\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_Platforming">
+      <UniqueIdentifier>{8673A7E9-5A46-3865-BC52-3172C00A97F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\FPS\Variant_Platforming\Animation">
+      <UniqueIdentifier>{305F343A-306D-3CAE-A52A-50B9219D4AFB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_Platforming\Animation\AnimNotify_EndDash.cpp">
+      <Filter>Source\FPS\Variant_Platforming\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Platforming\Animation\AnimNotify_EndDash.h">
+      <Filter>Source\FPS\Variant_Platforming\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\FPS\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_SideScrolling">
+      <UniqueIdentifier>{9EFA08AB-7B93-3FD7-97FA-BE0A9E274FF9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\FPS\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{57AF2C43-805E-3BCD-A9CC-8856EE568B51}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\FPS\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{A2AC9218-E2EF-31E1-9F5C-B9B20475F61D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\FPS\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_SideScrolling\Interfaces">
+      <UniqueIdentifier>{7E486DB1-DCFF-35F0-A225-2898DC75D134}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\Interfaces\SideScrollingInteractable.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\Interfaces\SideScrollingInteractable.h">
+      <Filter>Source\FPS\Variant_SideScrolling\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\FPS\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\FPS\Variant_SideScrolling\UI">
+      <UniqueIdentifier>{3B3F4FB5-2716-31AC-8F83-15A268A0511A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\FPS\Variant_SideScrolling\UI\SideScrollingUI.cpp">
+      <Filter>Source\FPS\Variant_SideScrolling\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\FPS\Variant_SideScrolling\UI\SideScrollingUI.h">
+      <Filter>Source\FPS\Variant_SideScrolling\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
